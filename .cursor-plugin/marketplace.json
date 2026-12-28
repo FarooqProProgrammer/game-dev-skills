@@ -1,0 +1,13 @@
+{
+  "name": "game-dev-skills",
+  "owner": {
+    "name": "FarooqProProgrammer"
+  },
+  "plugins": [
+    {
+      "name": "game-dev-skills",
+      "source": "./",
+      "description": "Game development skills: 2D and 3D browser games, game design, audio, performance, playtesting and publishing."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "game-dev-skills",
+  "description": "Game development skills: 2D and 3D browser games, game design, audio, performance, playtesting and publishing.",
+  "owner": {
+    "name": "FarooqProProgrammer",
+    "url": "https://github.com/FarooqProProgrammer"
+  },
+  "plugins": [
+    {
+      "name": "game-dev-skills",
+      "source": "./",
+      "description": "Game development skills: 2D and 3D browser games, game design, audio, performance, playtesting and publishing."
+    }
+  ]
+}

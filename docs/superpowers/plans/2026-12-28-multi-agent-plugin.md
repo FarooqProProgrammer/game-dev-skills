@@ -23,21 +23,21 @@ beside it. `scripts/validate.mjs` checks them all with no dependencies.
 
 ## Tasks
 ### 1. Validator, layout and manifests
-- [ ] Write `scripts/validate.mjs`; run it; it fails (no `skills/`, no manifests)
-- [ ] `git mv web-game-builder skills/web-game-builder`
-- [ ] Add `.claude-plugin/{plugin,marketplace}.json`, `.codex-plugin/plugin.json`,
+- [x] Write `scripts/validate.mjs`; run it; it fails (no `skills/`, no manifests)
+- [x] `git mv web-game-builder skills/web-game-builder`
+- [x] Add `.claude-plugin/{plugin,marketplace}.json`, `.codex-plugin/plugin.json`,
       `.agents/plugins/marketplace.json`, `.cursor-plugin/{plugin,marketplace}.json`,
       `gemini-extension.json` (contextFileName `skills/README.md`)
 ### 2. Skills
-- [ ] web-game-2d, with a runnable Phaser template under `assets/`
-- [ ] game-playtest, with `scripts/playtest.mjs`
-- [ ] game-design, game-audio, game-performance, game-publish
+- [x] web-game-2d, with a runnable Phaser template under `assets/`
+- [x] game-playtest, with `scripts/playtest.mjs`
+- [x] game-design, game-audio, game-performance, game-publish
 ### 3. Docs
-- [ ] README.md, LICENSE, AGENTS.md, CLAUDE.md, GEMINI.md, skills/README.md
+- [x] README.md, LICENSE, AGENTS.md, CLAUDE.md, GEMINI.md, skills/README.md
 ### 4. Verify
-- [ ] Validator passes; a deliberate version mismatch fails it
-- [ ] Template builds; playtest passes on it and fails on a broken copy
-- [ ] Audio and performance snippets run in Chromium
-- [ ] `claude plugin validate --strict`; install from a local marketplace
-- [ ] Real Codex and Gemini CLIs and `skills` CLI install from the local folder
-- [ ] Code review, commit, push
+- [x] Validator passes; a deliberate version mismatch fails it
+- [x] Template builds; playtest passes on it and fails on a broken copy
+- [x] Audio and performance snippets run in Chromium
+- [x] `claude plugin validate --strict`; install from a local marketplace
+- [x] Real Codex and Gemini CLIs and `skills` CLI install from the local folder
+- [x] Code review (self-review), commit, push
