@@ -1,0 +1,19 @@
+{
+  "name": "game-dev-skills",
+  "version": "1.0.0",
+  "description": "Game development skills: 2D and 3D browser games, game design, audio, performance, playtesting and publishing.",
+  "author": {
+    "name": "FarooqProProgrammer",
+    "url": "https://github.com/FarooqProProgrammer"
+  },
+  "homepage": "https://github.com/FarooqProProgrammer/game-dev-skills",
+  "repository": "https://github.com/FarooqProProgrammer/game-dev-skills",
+  "license": "MIT",
+  "keywords": [
+    "game-development",
+    "threejs",
+    "phaser",
+    "html5",
+    "playtesting"
+  ]
+}

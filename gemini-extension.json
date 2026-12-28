@@ -1,0 +1,6 @@
+{
+  "name": "game-dev-skills",
+  "version": "1.0.0",
+  "description": "Game development skills: 2D and 3D browser games, game design, audio, performance, playtesting and publishing.",
+  "contextFileName": "skills/README.md"
+}

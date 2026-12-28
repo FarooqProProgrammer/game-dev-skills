@@ -1,0 +1,20 @@
+{
+  "name": "game-dev-skills",
+  "interface": {
+    "displayName": "Game Dev Skills"
+  },
+  "plugins": [
+    {
+      "name": "game-dev-skills",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
